@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>REAL ESTATE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body {margin:0;font-family:'Poppins',sans-serif;background:#f4f7fb;color:#333;}
+    header {background:#222;color:#fff;padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;}
+    header .brand {font-size:1.5rem;font-weight:600;}
+    header nav a {color:#fff;margin-left:1rem;text-decoration:none;}
+    .hero {display:flex;flex-wrap:wrap;align-items:center;padding:2rem;background:#e9f5ff;}
+    .hero-text {flex:1;min-width:250px;}
+    .hero-text h1 {font-size:2rem;margin:0 0 1rem;}
+    .hero-text p {margin-bottom:1rem;color:#555;}
+    .hero img {flex:1;max-width:500px;width:100%;border-radius:12px;}
+    .section {padding:3rem 2rem;}
+    h2 {margin-bottom:1rem;color:#222;}
+    .grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;}
+    .card {background:#fff;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.1);overflow:hidden;}
+    .card img {width:100%;height:200px;object-fit:cover;}
+    .card-body {padding:1rem;}
+    .card-body h3 {margin:0 0 .5rem;}
+    .card-body p {margin:.3rem 0;color:#666;font-size:.9rem;}
+    .btn {display:inline-block;padding:.6rem 1rem;background:#0077cc;color:#fff;text-decoration:none;border-radius:6px;}
+    footer {background:#222;color:#ddd;padding:2rem;text-align:center;}
+    footer a{color:#fff;text-decoration:none;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">PrimeNest Realty</div>
+    <nav>
+      <a href="#listings">Listings</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Find Your Dream Home</h1>
+      <p>Browse luxury villas, modern apartments, and premium offices at the best locations.</p>
+      <a href="#listings" class="btn">View Listings</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1505691723518-36a5ac3be353?q=80&w=1400&auto=format&fit=crop" alt="Luxury house">
+  </section>
+
+  <section id="listings" class="section">
+    <h2>Featured Properties</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1400&auto=format&fit=crop" alt="Modern Apartment">
+        <div class="card-body">
+          <h3>Modern Apartment</h3>
+          <p>2 BHK • ₹75 Lakhs • jaipur</p>
+          <a href="#contact" class="btn">Enquire</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/466378675.jpg?k=47439be8a91e422a1dbef4f02630d6c86f1266a815d7bd8f21b2c5ce0492bcc1&o=&hp=1" alt="Luxury Villa">
+        <div class="card-body">
+          <h3>Luxury Villa</h3>
+          <p>4 BHK • ₹2.5 Cr • jaipur</p>
+          <a href="#contact" class="btn">Enquire</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1400&auto=format&fit=crop" alt="Independent House">
+        <div class="card-body">
+          <h3>Independent House</h3>
+          <p>3 BHK • ₹1.2 Cr • jaipur</p>
+          <a href="#contact" class="btn">Enquire</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>At <strong>real estate</strong>Welcome to our real estate company, where we help you find not just a property, but a place to call home. With years of experience in the real estate market, we specialize in buying, selling, and renting residential as well as commercial properties. Our mission is to provide trusted guidance, personalized solutions, and transparent services to make your real estate journey smooth and stress-free. Whether you’re a first-time buyer, an investor, or looking to upgrade, we are committed to helping you find the perfect property that matches your needs and lifestyle.</p>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>We’re always here to help you with buying, selling, or renting properties.</p>
+    <p><strong>Phone:</strong> <a href="tel:+917220957013">+91 7220957013</a></p>
+    <p><strong>Email:</strong> <a href="mailto:pradeepsinghlakh@gmail.com">pradeepsinghlakh@gmail.com</a></p>
+    <p><strong>Address:</strong> Vpm circle kharva circle patrakaar colony Mansarovar Jaipur</p>
+    <p><strong>company link:</strong> <a href="https://www.grahvirasat.com/">https//wwwgrahvirasat.com</a></p>
+  </section>
+
+  <footer>
+    © <span id="year"></span> realestate • All Rights Reserved
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
